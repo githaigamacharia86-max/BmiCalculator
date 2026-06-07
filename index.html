@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>BMI CALCULATOR</title>
+</head>
+<body>
+    <div class="Container">
+        <div class="Box">
+            <h1>BMI CALCULATOR</h1>
+            <div class="Content">
+                <div class="Input">
+                    <label for="Height"><b>Height (CM)</b></label>
+                    <input type="Number" id="Height">
+                </div>
+                <div class="Input">
+                    <label for="Weight"><b>Weight (KG)</b></label>
+                    <input type="Number" id="Weight">
+                </div>
+
+                   <button id="Calculate">Caculate BMI</button>
+            </div>
+            <div class="Result">
+                <p>Your BMI is :</p>
+                <div id="Output">00.00</div>
+                <p class="BmiResult"></p>
+
+            </div>
+            <section class="BmiScale">
+                <div style="--color: var(--Underweight)">
+                    <h5>UnderWeight</h5>
+                    <p style="font-size: 12px; font-weight: bold;">&lt; 18.5</p>
+
+                </div>
+                <div style="--color:var(--Healthy)">
+                    <h5>Healthy</h5>
+                     <p style="font-size: 12px; font-weight: bold;">18.5-24.9</p>
+
+                </div>
+                <div style="--color:var(--OverWeight)">
+                    <h5>OverWeight</h5>
+                     <p style="font-size: 12px; font-weight: bold;">25-29.9</p>
+
+                </div>
+                <div style="--color:var(--Obese)">
+                    <h5>Obese</h5>
+                     <p style="font-size: 12px; font-weight: bold;">&ge; 30</p>
+
+                </div>
+
+            </section>
+        </div>
+
+    </div>
+    <div class="particles" aria-hidden="true"></div>
+    <button class="chat-toggle" aria-label="Open BMI Assistant">Ask BMI Assistant</button>
+    <div class="chat-panel" id="chatPanel">
+        <div class="chat-header">
+            <strong>BMI Assistant</strong>
+            <button class="chat-close" aria-label="Close chat">&times;</button>
+        </div>
+        <div class="chat-messages" id="chatMessages">
+            <div class="message bot">
+                Hello! Calculate your BMI, then tell me your result or status, and I can share tips and meal ideas.
+            </div>
+        </div>
+        <div class="chat-input-area">
+            <input type="text" id="chatInput" placeholder="Type your message..." />
+            <button id="chatSend">Send</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+    <footer class="footer">&copy; Developed by Githaiga | All rights reserved</footer>
+</body>
+</html>
